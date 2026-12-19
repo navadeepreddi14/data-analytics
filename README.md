@@ -1,3 +1,10 @@
+![Danny's Diner — Customer analytics and loyalty case study](.github/readme-banner.svg)
+
+![SQL](https://img.shields.io/badge/SQL-2563EB?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-A16207?style=for-the-badge&logo=powerbi&logoColor=white)
+![Analytics](https://img.shields.io/badge/Analytics-0F766E?style=for-the-badge)
+
 # Danny’s Diner · Customer analytics
 
 How often do customers visit, which dishes do they choose and how does joining the loyalty program change the analysis?
